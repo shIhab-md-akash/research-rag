@@ -1,0 +1,417 @@
+[
+ {
+  "id": "q01",
+  "type": "factual",
+  "question": "What are the two RAG formulations proposed for using retrieved documents during generation?",
+  "papers": [
+   "2005.11401"
+  ],
+  "keywords": [
+   [
+    "RAG-Sequence"
+   ],
+   [
+    "RAG-Token"
+   ]
+  ]
+ },
+ {
+  "id": "q02",
+  "type": "factual",
+  "question": "Which pre-trained model is used as the generator in the original RAG model?",
+  "papers": [
+   "2005.11401"
+  ],
+  "keywords": [
+   [
+    "BART"
+   ]
+  ]
+ },
+ {
+  "id": "q03",
+  "type": "factual",
+  "question": "What kind of encoder architecture does Dense Passage Retrieval use for questions and passages?",
+  "papers": [
+   "2004.04906"
+  ],
+  "keywords": [
+   [
+    "dual",
+    "bi-encoder",
+    "two independent"
+   ]
+  ]
+ },
+ {
+  "id": "q04",
+  "type": "factual",
+  "question": "Which sparse retrieval baseline does Dense Passage Retrieval outperform?",
+  "papers": [
+   "2004.04906"
+  ],
+  "keywords": [
+   [
+    "BM25"
+   ]
+  ]
+ },
+ {
+  "id": "q05",
+  "type": "factual",
+  "question": "What does REALM add to language model pre-training?",
+  "papers": [
+   "2002.08909"
+  ],
+  "keywords": [
+   [
+    "retriever",
+    "retrieval"
+   ]
+  ]
+ },
+ {
+  "id": "q06",
+  "type": "factual",
+  "question": "How does Fusion-in-Decoder process multiple retrieved passages?",
+  "papers": [
+   "2007.01282"
+  ],
+  "keywords": [
+   [
+    "independently"
+   ]
+  ]
+ },
+ {
+  "id": "q07",
+  "type": "factual",
+  "question": "Which network structure does Sentence-BERT use to produce comparable sentence embeddings?",
+  "papers": [
+   "1908.10084"
+  ],
+  "keywords": [
+   [
+    "siamese"
+   ]
+  ]
+ },
+ {
+  "id": "q08",
+  "type": "factual",
+  "question": "What is the name of the interaction mechanism ColBERT uses between queries and documents?",
+  "papers": [
+   "2004.12832"
+  ],
+  "keywords": [
+   [
+    "late interaction"
+   ]
+  ]
+ },
+ {
+  "id": "q09",
+  "type": "factual",
+  "question": "Which passage ranking dataset is BERT re-ranking evaluated on, using MRR@10?",
+  "papers": [
+   "1901.04085"
+  ],
+  "keywords": [
+   [
+    "MS MARCO",
+    "MSMARCO"
+   ]
+  ]
+ },
+ {
+  "id": "q10",
+  "type": "factual",
+  "question": "What does HyDE generate before encoding a query for retrieval?",
+  "papers": [
+   "2212.10496"
+  ],
+  "keywords": [
+   [
+    "hypothetical"
+   ]
+  ]
+ },
+ {
+  "id": "q11",
+  "type": "factual",
+  "question": "What special tokens does Self-RAG use to decide on retrieval and critique its output?",
+  "papers": [
+   "2310.11511"
+  ],
+  "keywords": [
+   [
+    "reflection"
+   ]
+  ]
+ },
+ {
+  "id": "q12",
+  "type": "factual",
+  "question": "What component of Corrective RAG judges the quality of retrieved documents?",
+  "papers": [
+   "2401.15884"
+  ],
+  "keywords": [
+   [
+    "retrieval evaluator"
+   ]
+  ]
+ },
+ {
+  "id": "q13",
+  "type": "factual",
+  "question": "What three RAG paradigms does the survey describe?",
+  "papers": [
+   "2312.10997"
+  ],
+  "keywords": [
+   [
+    "Naive"
+   ],
+   [
+    "Advanced"
+   ],
+   [
+    "Modular"
+   ]
+  ]
+ },
+ {
+  "id": "q14",
+  "type": "factual",
+  "question": "Which quality dimensions does Ragas evaluate?",
+  "papers": [
+   "2309.15217"
+  ],
+  "keywords": [
+   [
+    "faithfulness"
+   ],
+   [
+    "relevance",
+    "relevancy"
+   ]
+  ]
+ },
+ {
+  "id": "q15",
+  "type": "factual",
+  "question": "Where in a long input context do language models use relevant information worst?",
+  "papers": [
+   "2307.03172"
+  ],
+  "keywords": [
+   [
+    "middle"
+   ]
+  ]
+ },
+ {
+  "id": "q16",
+  "type": "factual",
+  "question": "How many datasets are included in the BEIR benchmark?",
+  "papers": [
+   "2104.08663"
+  ],
+  "keywords": [
+   [
+    "18"
+   ]
+  ]
+ },
+ {
+  "id": "q17",
+  "type": "factual",
+  "question": "How does RAPTOR organise documents for retrieval?",
+  "papers": [
+   "2401.18059"
+  ],
+  "keywords": [
+   [
+    "tree"
+   ]
+  ]
+ },
+ {
+  "id": "q18",
+  "type": "comparison",
+  "question": "How do Dense Passage Retrieval and ColBERT differ in how queries interact with passages?",
+  "papers": [
+   "2004.04906",
+   "2004.12832"
+  ],
+  "keywords": [
+   [
+    "late interaction"
+   ]
+  ]
+ },
+ {
+  "id": "q19",
+  "type": "comparison",
+  "question": "Compare how Self-RAG and Corrective RAG handle poor retrieval results.",
+  "papers": [
+   "2310.11511",
+   "2401.15884"
+  ],
+  "keywords": [
+   [
+    "reflection"
+   ],
+   [
+    "evaluator"
+   ]
+  ]
+ },
+ {
+  "id": "q20",
+  "type": "comparison",
+  "question": "How do the RAG model and REALM each use a retriever with a language model?",
+  "papers": [
+   "2005.11401",
+   "2002.08909"
+  ],
+  "keywords": [
+   [
+    "retriev"
+   ]
+  ]
+ },
+ {
+  "id": "q21",
+  "type": "comparison",
+  "question": "How do Fusion-in-Decoder and the original RAG model differ in combining passages?",
+  "papers": [
+   "2007.01282",
+   "2005.11401"
+  ],
+  "keywords": [
+   [
+    "decoder"
+   ]
+  ]
+ },
+ {
+  "id": "q22",
+  "type": "filtered",
+  "question": "What method is proposed for reranking passages?",
+  "papers": [
+   "1901.04085"
+  ],
+  "keywords": [
+   [
+    "BERT"
+   ]
+  ],
+  "filters": {
+   "topic": "reranking"
+  }
+ },
+ {
+  "id": "q23",
+  "type": "filtered",
+  "question": "How is retrieval augmented generation evaluated automatically?",
+  "papers": [
+   "2309.15217"
+  ],
+  "keywords": [
+   [
+    "faithfulness"
+   ]
+  ],
+  "filters": {
+   "topic": "evaluation",
+   "years": [
+    2023,
+    2023
+   ]
+  }
+ },
+ {
+  "id": "q24",
+  "type": "filtered",
+  "question": "What problem with dense retrieval training data is addressed?",
+  "papers": [
+   "2212.10496"
+  ],
+  "keywords": [
+   [
+    "relevance label",
+    "zero-shot",
+    "hypothetical"
+   ]
+  ],
+  "filters": {
+   "author": "Luyu Gao"
+  }
+ },
+ {
+  "id": "q25",
+  "type": "filtered",
+  "question": "How are long documents summarised for retrieval?",
+  "papers": [
+   "2401.18059"
+  ],
+  "keywords": [
+   [
+    "cluster",
+    "tree",
+    "recursive"
+   ]
+  ],
+  "filters": {
+   "years": [
+    2024,
+    2024
+   ],
+   "topic": "indexing"
+  }
+ },
+ {
+  "id": "q26",
+  "type": "unanswerable",
+  "question": "What is the best fertiliser for Boro rice in Bangladesh?",
+  "papers": [],
+  "keywords": []
+ },
+ {
+  "id": "q27",
+  "type": "unanswerable",
+  "question": "What was the stock price of Google on 1 January 2026?",
+  "papers": [],
+  "keywords": []
+ },
+ {
+  "id": "q28",
+  "type": "unanswerable",
+  "question": "Which paper in this collection proposes a quantum computing algorithm for factoring?",
+  "papers": [],
+  "keywords": []
+ },
+ {
+  "id": "q29",
+  "type": "unanswerable",
+  "question": "What is the recommended dosage of paracetamol for adults?",
+  "papers": [],
+  "keywords": []
+ },
+ {
+  "id": "q30",
+  "type": "unanswerable",
+  "question": "Who won the 2022 FIFA World Cup?",
+  "papers": [],
+  "keywords": []
+ },
+ {
+  "id": "q31",
+  "type": "unanswerable",
+  "question": "What is the refund policy of our company?",
+  "papers": [],
+  "keywords": []
+ }
+]

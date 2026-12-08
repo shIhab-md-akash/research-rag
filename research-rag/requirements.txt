@@ -1,0 +1,7 @@
+streamlit==1.68.0
+pypdf==6.17.0
+chromadb==1.5.9
+fastembed==0.9.1
+google-genai==3.8.0
+python-dotenv==1.2.3
+rank-bm25==0.2.2

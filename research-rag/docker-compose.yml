@@ -1,0 +1,25 @@
+services:
+  app:
+    build: .
+    env_file: .env
+    ports:
+      - "127.0.0.1:8501:8501"   # visible only on the server itself
+    volumes:
+      - rag-data:/app/data      # your papers survive restarts and updates
+    restart: unless-stopped
+
+  # HTTPS for a real domain:  docker compose --profile https up -d --build
+  caddy:
+    image: caddy:2
+    profiles: [https]
+    command: caddy reverse-proxy --from ${DOMAIN:-localhost} --to app:8501
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy-data:/data
+    restart: unless-stopped
+
+volumes:
+  rag-data:
+  caddy-data:

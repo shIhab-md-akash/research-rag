@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "publish-research-rag",
+			"type": "shell",
+			"command": "git init; git add -A; if (git ls-files --error-unmatch .env 2>$null) { throw '.env would be committed' }; git diff --cached --check; git -c user.name='Shihab Md. Akash' -c user.email='github@users.noreply.github.com' commit -m 'Initial commit'; git branch -M main; git remote remove origin 2>$null; git remote add origin https://github.com/shIhab-md-akash/research-rag.git; git push -u origin main",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
