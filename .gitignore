@@ -6,3 +6,6 @@ data/*
 !data/papers/
 data/papers/*
 !data/papers/.gitkeep
+
+research-rag/
+*.zip
